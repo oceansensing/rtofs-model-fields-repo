@@ -1,0 +1,240 @@
+{
+ "schema": 1,
+ "product": "ssh-rtofs",
+ "title": "RTOFS sea surface height",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T14:23:19Z",
+ "updated": "2026-12-05T14:23:19Z",
+ "hour": "2026-12-05T14:00:00Z",
+ "modelRun": "2026-12-05T00:00:00Z",
+ "source": "NOAA NCEP Global RTOFS",
+ "hours": [
+  "2026-12-05T14:00:00Z"
+ ],
+ "files": {
+  "ssh-rtofs.json": {
+   "bytes": 5863001,
+   "sha256": "3a975ac6d0a2a7384b8c36f9645fc493486440ae432200feb1f5a53275ce2fae"
+  },
+  "ssh-rtofs.v20261204T1400Z.r20261205T0000Z.json": {
+   "bytes": 5854422
+  },
+  "ssh-rtofs.v20261204T1500Z.r20261205T0000Z.json": {
+   "bytes": 5854362
+  },
+  "ssh-rtofs.v20261204T1600Z.r20261205T0000Z.json": {
+   "bytes": 5853898
+  },
+  "ssh-rtofs.v20261204T1700Z.r20261205T0000Z.json": {
+   "bytes": 5854291
+  },
+  "ssh-rtofs.v20261204T1800Z.r20261205T0000Z.json": {
+   "bytes": 5853508
+  },
+  "ssh-rtofs.v20261204T1900Z.r20261205T0000Z.json": {
+   "bytes": 5853578
+  },
+  "ssh-rtofs.v20261204T2000Z.r20261205T0000Z.json": {
+   "bytes": 5853733
+  },
+  "ssh-rtofs.v20261204T2100Z.r20261205T0000Z.json": {
+   "bytes": 5854009
+  },
+  "ssh-rtofs.v20261204T2200Z.r20261205T0000Z.json": {
+   "bytes": 5854219
+  },
+  "ssh-rtofs.v20261204T2300Z.r20261205T0000Z.json": {
+   "bytes": 5854161
+  },
+  "ssh-rtofs.v20261205T0000Z.r20261205T0000Z.json": {
+   "bytes": 5853836
+  },
+  "ssh-rtofs.v20261205T0100Z.r20261205T0000Z.json": {
+   "bytes": 5854737
+  },
+  "ssh-rtofs.v20261205T0200Z.r20261205T0000Z.json": {
+   "bytes": 5852924
+  },
+  "ssh-rtofs.v20261205T0300Z.r20261205T0000Z.json": {
+   "bytes": 5852631
+  },
+  "ssh-rtofs.v20261205T0400Z.r20261205T0000Z.json": {
+   "bytes": 5852672
+  },
+  "ssh-rtofs.v20261205T0500Z.r20261205T0000Z.json": {
+   "bytes": 5852922
+  },
+  "ssh-rtofs.v20261205T0600Z.r20261205T0000Z.json": {
+   "bytes": 5852279
+  },
+  "ssh-rtofs.v20261205T0700Z.r20261205T0000Z.json": {
+   "bytes": 5853530
+  },
+  "ssh-rtofs.v20261205T0800Z.r20261205T0000Z.json": {
+   "bytes": 5854189
+  },
+  "ssh-rtofs.v20261205T0900Z.r20261205T0000Z.json": {
+   "bytes": 5852717
+  },
+  "ssh-rtofs.v20261205T1000Z.r20261205T0000Z.json": {
+   "bytes": 5852964
+  },
+  "ssh-rtofs.v20261205T1100Z.r20261205T0000Z.json": {
+   "bytes": 5852542
+  },
+  "ssh-rtofs.v20261205T1200Z.r20261205T0000Z.json": {
+   "bytes": 5854109
+  },
+  "ssh-rtofs.v20261205T1300Z.r20261205T0000Z.json": {
+   "bytes": 5854506
+  },
+  "ssh-rtofs.v20261205T1400Z.json": {
+   "bytes": 5854369
+  },
+  "ssh-rtofs.v20261205T1500Z.json": {
+   "bytes": 5852767
+  },
+  "ssh-rtofs.v20261205T1600Z.json": {
+   "bytes": 5852996
+  },
+  "ssh-rtofs.v20261205T1700Z.json": {
+   "bytes": 5854572
+  },
+  "ssh-rtofs.v20261205T1800Z.json": {
+   "bytes": 5854946
+  },
+  "ssh-rtofs.v20261205T1900Z.json": {
+   "bytes": 5855479
+  },
+  "ssh-rtofs.v20261205T2000Z.json": {
+   "bytes": 5855493
+  },
+  "ssh-rtofs.v20261205T2100Z.json": {
+   "bytes": 5855485
+  },
+  "ssh-rtofs.v20261205T2200Z.json": {
+   "bytes": 5855244
+  },
+  "ssh-rtofs.v20261205T2300Z.json": {
+   "bytes": 5855104
+  },
+  "ssh-rtofs.v20261206T0000Z.json": {
+   "bytes": 5855095
+  },
+  "ssh-rtofs.v20261206T0100Z.json": {
+   "bytes": 5855087
+  },
+  "ssh-rtofs.v20261206T0200Z.json": {
+   "bytes": 5855123
+  },
+  "ssh-rtofs.v20261206T0300Z.json": {
+   "bytes": 5854320
+  },
+  "ssh-rtofs.v20261206T0400Z.json": {
+   "bytes": 5854247
+  },
+  "ssh-rtofs.v20261206T0500Z.json": {
+   "bytes": 5853950
+  },
+  "ssh-rtofs.v20261206T0600Z.json": {
+   "bytes": 5853508
+  },
+  "ssh-rtofs.v20261206T0700Z.json": {
+   "bytes": 5853530
+  },
+  "ssh-rtofs.v20261206T0800Z.json": {
+   "bytes": 5853661
+  },
+  "ssh-rtofs.v20261206T0900Z.json": {
+   "bytes": 5853722
+  },
+  "ssh-rtofs.v20261206T1000Z.json": {
+   "bytes": 5853813
+  },
+  "ssh-rtofs.v20261206T1100Z.json": {
+   "bytes": 5853110
+  },
+  "ssh-rtofs.v20261206T1200Z.json": {
+   "bytes": 5853322
+  },
+  "ssh-rtofs.v20261206T1300Z.json": {
+   "bytes": 5853015
+  },
+  "ssh-rtofs.v20261206T1400Z.json": {
+   "bytes": 5853401
+  },
+  "ssh-rtofs.v20261206T1500Z.json": {
+   "bytes": 5853512
+  },
+  "ssh-rtofs.v20261206T1600Z.json": {
+   "bytes": 5853453
+  },
+  "ssh-rtofs.v20261206T1700Z.json": {
+   "bytes": 5853835
+  },
+  "ssh-rtofs.v20261206T1800Z.json": {
+   "bytes": 5854239
+  },
+  "ssh-rtofs.v20261206T1900Z.json": {
+   "bytes": 5851503
+  },
+  "ssh-rtofs.v20261206T2000Z.json": {
+   "bytes": 5852074
+  },
+  "ssh-rtofs.v20261206T2100Z.json": {
+   "bytes": 5851689
+  },
+  "ssh-rtofs.v20261206T2200Z.json": {
+   "bytes": 5854148
+  },
+  "ssh-rtofs.v20261206T2300Z.json": {
+   "bytes": 5854891
+  },
+  "ssh-rtofs.v20261207T0000Z.json": {
+   "bytes": 5855203
+  },
+  "ssh-rtofs.v20261207T0100Z.json": {
+   "bytes": 5854556
+  },
+  "ssh-rtofs.v20261207T0200Z.json": {
+   "bytes": 5854472
+  },
+  "ssh-rtofs.v20261207T0300Z.json": {
+   "bytes": 5853831
+  },
+  "ssh-rtofs.v20261207T0400Z.json": {
+   "bytes": 5852393
+  },
+  "ssh-rtofs.v20261207T0500Z.json": {
+   "bytes": 5853489
+  },
+  "ssh-rtofs.v20261207T0600Z.json": {
+   "bytes": 5854326
+  },
+  "ssh-rtofs.v20261207T0700Z.json": {
+   "bytes": 5853970
+  },
+  "ssh-rtofs.v20261207T0800Z.json": {
+   "bytes": 5853442
+  },
+  "ssh-rtofs.v20261207T0900Z.json": {
+   "bytes": 5854016
+  },
+  "ssh-rtofs.v20261207T1000Z.json": {
+   "bytes": 5852480
+  },
+  "ssh-rtofs.v20261207T1100Z.json": {
+   "bytes": 5854138
+  },
+  "ssh-rtofs.v20261207T1200Z.json": {
+   "bytes": 5854292
+  },
+  "ssh-rtofs.v20261207T1300Z.json": {
+   "bytes": 5854298
+  },
+  "ssh-rtofs.v20261207T1400Z.json": {
+   "bytes": 5854391
+  }
+ }
+}

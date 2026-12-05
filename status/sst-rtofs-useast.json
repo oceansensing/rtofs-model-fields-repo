@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "product": "sst-rtofs-useast",
+ "title": "RTOFS US East surface temperature",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T14:23:19Z",
+ "updated": "2026-12-05T14:23:19Z",
+ "hour": "2026-12-05T12:00:00Z",
+ "modelRun": "2026-12-05T00:00:00Z",
+ "source": "NOAA NCEP Global RTOFS",
+ "hours": [
+  "2026-12-05T12:00:00Z"
+ ],
+ "files": {
+  "sst-rtofs-useast.json": {
+   "bytes": 4350860,
+   "sha256": "2eb5114ed48c4a54d914232c07f0e4c1d59b9589b702b19b58fa3eae48db5b3e"
+  },
+  "sst-rtofs-useast.v20261204T1200Z.r20261205T0000Z.json": {
+   "bytes": 4347960
+  },
+  "sst-rtofs-useast.v20261204T1800Z.r20261205T0000Z.json": {
+   "bytes": 4348439
+  },
+  "sst-rtofs-useast.v20261205T0000Z.r20261205T0000Z.json": {
+   "bytes": 4348272
+  },
+  "sst-rtofs-useast.v20261205T0600Z.r20261205T0000Z.json": {
+   "bytes": 4348904
+  },
+  "sst-rtofs-useast.v20261205T1200Z.json": {
+   "bytes": 4349237
+  },
+  "sst-rtofs-useast.v20261205T1800Z.json": {
+   "bytes": 4349209
+  },
+  "sst-rtofs-useast.v20261206T0000Z.json": {
+   "bytes": 4349159
+  },
+  "sst-rtofs-useast.v20261206T0600Z.json": {
+   "bytes": 4349865
+  },
+  "sst-rtofs-useast.v20261206T1200Z.json": {
+   "bytes": 4349284
+  },
+  "sst-rtofs-useast.v20261206T1800Z.json": {
+   "bytes": 4349464
+  },
+  "sst-rtofs-useast.v20261207T0000Z.json": {
+   "bytes": 4350013
+  },
+  "sst-rtofs-useast.v20261207T0600Z.json": {
+   "bytes": 4350368
+  },
+  "sst-rtofs-useast.v20261207T1200Z.json": {
+   "bytes": 4350739
+  }
+ }
+}
