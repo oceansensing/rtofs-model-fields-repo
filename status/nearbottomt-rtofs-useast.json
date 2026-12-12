@@ -1,0 +1,60 @@
+{
+ "schema": 1,
+ "product": "nearbottomt-rtofs-useast",
+ "title": "RTOFS US East near-bottom temperature",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T14:03:30Z",
+ "updated": "2026-12-12T14:03:30Z",
+ "hour": "2026-12-12T12:00:00Z",
+ "modelRun": "2026-12-12T00:00:00Z",
+ "source": "NOAA NCEP Global RTOFS",
+ "hours": [
+  "2026-12-12T12:00:00Z"
+ ],
+ "files": {
+  "nearbottomt-rtofs-useast.json": {
+   "bytes": 4071152,
+   "sha256": "ffb1442cbdc401c08d5d0a9d4836d04ef3859198b889c099c2694b41b16e82b9"
+  },
+  "nearbottomt-rtofs-useast.v20261211T1200Z.r20261212T0000Z.json": {
+   "bytes": 4069674
+  },
+  "nearbottomt-rtofs-useast.v20261211T1800Z.r20261212T0000Z.json": {
+   "bytes": 4069460
+  },
+  "nearbottomt-rtofs-useast.v20261212T0000Z.r20261212T0000Z.json": {
+   "bytes": 4069575
+  },
+  "nearbottomt-rtofs-useast.v20261212T0600Z.r20261212T0000Z.json": {
+   "bytes": 4069171
+  },
+  "nearbottomt-rtofs-useast.v20261212T1200Z.json": {
+   "bytes": 4069425
+  },
+  "nearbottomt-rtofs-useast.v20261212T1800Z.json": {
+   "bytes": 4069307
+  },
+  "nearbottomt-rtofs-useast.v20261213T0000Z.json": {
+   "bytes": 4069382
+  },
+  "nearbottomt-rtofs-useast.v20261213T0600Z.json": {
+   "bytes": 4069067
+  },
+  "nearbottomt-rtofs-useast.v20261213T1200Z.json": {
+   "bytes": 4069627
+  },
+  "nearbottomt-rtofs-useast.v20261213T1800Z.json": {
+   "bytes": 4069604
+  },
+  "nearbottomt-rtofs-useast.v20261214T0000Z.json": {
+   "bytes": 4069602
+  },
+  "nearbottomt-rtofs-useast.v20261214T0600Z.json": {
+   "bytes": 4069274
+  },
+  "nearbottomt-rtofs-useast.v20261214T1200Z.json": {
+   "bytes": 4069596
+  }
+ }
+}

@@ -1,0 +1,240 @@
+{
+ "schema": 1,
+ "product": "sit-rtofs",
+ "title": "RTOFS sea ice thickness",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-12T14:03:30Z",
+ "updated": "2026-12-12T14:03:30Z",
+ "hour": "2026-12-12T14:00:00Z",
+ "modelRun": "2026-12-12T00:00:00Z",
+ "source": "NOAA NCEP Global RTOFS",
+ "hours": [
+  "2026-12-12T14:00:00Z"
+ ],
+ "files": {
+  "sit-rtofs.json": {
+   "bytes": 4889518,
+   "sha256": "a26c28abbffdadf4f5b40cb1f2aedb0f31c1c2a4d4484cc1c1eb14b88578bead"
+  },
+  "sit-rtofs.v20261211T1400Z.r20261212T0000Z.json": {
+   "bytes": 4883909
+  },
+  "sit-rtofs.v20261211T1500Z.r20261212T0000Z.json": {
+   "bytes": 4883703
+  },
+  "sit-rtofs.v20261211T1600Z.r20261212T0000Z.json": {
+   "bytes": 4883628
+  },
+  "sit-rtofs.v20261211T1700Z.r20261212T0000Z.json": {
+   "bytes": 4883560
+  },
+  "sit-rtofs.v20261211T1800Z.r20261212T0000Z.json": {
+   "bytes": 4883342
+  },
+  "sit-rtofs.v20261211T1900Z.r20261212T0000Z.json": {
+   "bytes": 4883338
+  },
+  "sit-rtofs.v20261211T2000Z.r20261212T0000Z.json": {
+   "bytes": 4883169
+  },
+  "sit-rtofs.v20261211T2100Z.r20261212T0000Z.json": {
+   "bytes": 4883184
+  },
+  "sit-rtofs.v20261211T2200Z.r20261212T0000Z.json": {
+   "bytes": 4882932
+  },
+  "sit-rtofs.v20261211T2300Z.r20261212T0000Z.json": {
+   "bytes": 4882788
+  },
+  "sit-rtofs.v20261212T0000Z.r20261212T0000Z.json": {
+   "bytes": 4882816
+  },
+  "sit-rtofs.v20261212T0100Z.r20261212T0000Z.json": {
+   "bytes": 4882623
+  },
+  "sit-rtofs.v20261212T0200Z.r20261212T0000Z.json": {
+   "bytes": 4882595
+  },
+  "sit-rtofs.v20261212T0300Z.r20261212T0000Z.json": {
+   "bytes": 4882609
+  },
+  "sit-rtofs.v20261212T0400Z.r20261212T0000Z.json": {
+   "bytes": 4882495
+  },
+  "sit-rtofs.v20261212T0500Z.r20261212T0000Z.json": {
+   "bytes": 4882339
+  },
+  "sit-rtofs.v20261212T0600Z.r20261212T0000Z.json": {
+   "bytes": 4882196
+  },
+  "sit-rtofs.v20261212T0700Z.r20261212T0000Z.json": {
+   "bytes": 4882156
+  },
+  "sit-rtofs.v20261212T0800Z.r20261212T0000Z.json": {
+   "bytes": 4881979
+  },
+  "sit-rtofs.v20261212T0900Z.r20261212T0000Z.json": {
+   "bytes": 4881784
+  },
+  "sit-rtofs.v20261212T1000Z.r20261212T0000Z.json": {
+   "bytes": 4881504
+  },
+  "sit-rtofs.v20261212T1100Z.r20261212T0000Z.json": {
+   "bytes": 4881489
+  },
+  "sit-rtofs.v20261212T1200Z.r20261212T0000Z.json": {
+   "bytes": 4881277
+  },
+  "sit-rtofs.v20261212T1300Z.r20261212T0000Z.json": {
+   "bytes": 4881125
+  },
+  "sit-rtofs.v20261212T1400Z.json": {
+   "bytes": 4880886
+  },
+  "sit-rtofs.v20261212T1500Z.json": {
+   "bytes": 4880774
+  },
+  "sit-rtofs.v20261212T1600Z.json": {
+   "bytes": 4880608
+  },
+  "sit-rtofs.v20261212T1700Z.json": {
+   "bytes": 4880523
+  },
+  "sit-rtofs.v20261212T1800Z.json": {
+   "bytes": 4880398
+  },
+  "sit-rtofs.v20261212T1900Z.json": {
+   "bytes": 4880367
+  },
+  "sit-rtofs.v20261212T2000Z.json": {
+   "bytes": 4880367
+  },
+  "sit-rtofs.v20261212T2100Z.json": {
+   "bytes": 4880330
+  },
+  "sit-rtofs.v20261212T2200Z.json": {
+   "bytes": 4880206
+  },
+  "sit-rtofs.v20261212T2300Z.json": {
+   "bytes": 4880017
+  },
+  "sit-rtofs.v20261213T0000Z.json": {
+   "bytes": 4879840
+  },
+  "sit-rtofs.v20261213T0100Z.json": {
+   "bytes": 4879658
+  },
+  "sit-rtofs.v20261213T0200Z.json": {
+   "bytes": 4879677
+  },
+  "sit-rtofs.v20261213T0300Z.json": {
+   "bytes": 4879577
+  },
+  "sit-rtofs.v20261213T0400Z.json": {
+   "bytes": 4877985
+  },
+  "sit-rtofs.v20261213T0500Z.json": {
+   "bytes": 4879139
+  },
+  "sit-rtofs.v20261213T0600Z.json": {
+   "bytes": 4878991
+  },
+  "sit-rtofs.v20261213T0700Z.json": {
+   "bytes": 4878881
+  },
+  "sit-rtofs.v20261213T0800Z.json": {
+   "bytes": 4878962
+  },
+  "sit-rtofs.v20261213T0900Z.json": {
+   "bytes": 4878998
+  },
+  "sit-rtofs.v20261213T1000Z.json": {
+   "bytes": 4878798
+  },
+  "sit-rtofs.v20261213T1100Z.json": {
+   "bytes": 4878743
+  },
+  "sit-rtofs.v20261213T1200Z.json": {
+   "bytes": 4878636
+  },
+  "sit-rtofs.v20261213T1300Z.json": {
+   "bytes": 4878501
+  },
+  "sit-rtofs.v20261213T1400Z.json": {
+   "bytes": 4878408
+  },
+  "sit-rtofs.v20261213T1500Z.json": {
+   "bytes": 4878496
+  },
+  "sit-rtofs.v20261213T1600Z.json": {
+   "bytes": 4878220
+  },
+  "sit-rtofs.v20261213T1700Z.json": {
+   "bytes": 4878180
+  },
+  "sit-rtofs.v20261213T1800Z.json": {
+   "bytes": 4878094
+  },
+  "sit-rtofs.v20261213T1900Z.json": {
+   "bytes": 4878103
+  },
+  "sit-rtofs.v20261213T2000Z.json": {
+   "bytes": 4877904
+  },
+  "sit-rtofs.v20261213T2100Z.json": {
+   "bytes": 4877737
+  },
+  "sit-rtofs.v20261213T2200Z.json": {
+   "bytes": 4877784
+  },
+  "sit-rtofs.v20261213T2300Z.json": {
+   "bytes": 4877587
+  },
+  "sit-rtofs.v20261214T0000Z.json": {
+   "bytes": 4877494
+  },
+  "sit-rtofs.v20261214T0100Z.json": {
+   "bytes": 4877516
+  },
+  "sit-rtofs.v20261214T0200Z.json": {
+   "bytes": 4876047
+  },
+  "sit-rtofs.v20261214T0300Z.json": {
+   "bytes": 4877343
+  },
+  "sit-rtofs.v20261214T0400Z.json": {
+   "bytes": 4877331
+  },
+  "sit-rtofs.v20261214T0500Z.json": {
+   "bytes": 4877340
+  },
+  "sit-rtofs.v20261214T0600Z.json": {
+   "bytes": 4877388
+  },
+  "sit-rtofs.v20261214T0700Z.json": {
+   "bytes": 4877289
+  },
+  "sit-rtofs.v20261214T0800Z.json": {
+   "bytes": 4877368
+  },
+  "sit-rtofs.v20261214T0900Z.json": {
+   "bytes": 4877342
+  },
+  "sit-rtofs.v20261214T1000Z.json": {
+   "bytes": 4877394
+  },
+  "sit-rtofs.v20261214T1100Z.json": {
+   "bytes": 4875994
+  },
+  "sit-rtofs.v20261214T1200Z.json": {
+   "bytes": 4875954
+  },
+  "sit-rtofs.v20261214T1300Z.json": {
+   "bytes": 4877295
+  },
+  "sit-rtofs.v20261214T1400Z.json": {
+   "bytes": 4877202
+  }
+ }
+}
