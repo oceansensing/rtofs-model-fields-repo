@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "product": "sst-rtofs-useast",
+ "title": "RTOFS US East surface temperature",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T19:56:02Z",
+ "updated": "2026-12-19T19:56:02Z",
+ "hour": "2026-12-19T18:00:00Z",
+ "modelRun": "2026-12-19T00:00:00Z",
+ "source": "NOAA NCEP Global RTOFS",
+ "hours": [
+  "2026-12-19T18:00:00Z"
+ ],
+ "files": {
+  "sst-rtofs-useast.json": {
+   "bytes": 4360752,
+   "sha256": "50e02a944abfa5c75eabd0d594964ca8261ba8925bceba5128332987eadaf1d4"
+  },
+  "sst-rtofs-useast.v20261219T1200Z.json": {
+   "bytes": 4358716
+  },
+  "sst-rtofs-useast.v20261219T1800Z.json": {
+   "bytes": 4359145
+  },
+  "sst-rtofs-useast.v20261221T1800Z.json": {
+   "bytes": 4360094
+  }
+ }
+}

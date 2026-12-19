@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "product": "sss-rtofs-useast",
+ "title": "RTOFS US East surface salinity",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T19:56:02Z",
+ "updated": "2026-12-19T19:56:02Z",
+ "hour": "2026-12-19T18:00:00Z",
+ "modelRun": "2026-12-19T00:00:00Z",
+ "source": "NOAA NCEP Global RTOFS",
+ "hours": [
+  "2026-12-19T18:00:00Z"
+ ],
+ "files": {
+  "sss-rtofs-useast.json": {
+   "bytes": 4420092,
+   "sha256": "4eb43cd90e0236cf6f76b62546b583a2ea1bea8367bc2be02b2ab90fb92063ce"
+  },
+  "sss-rtofs-useast.v20261219T1200Z.json": {
+   "bytes": 4418472
+  },
+  "sss-rtofs-useast.v20261219T1800Z.json": {
+   "bytes": 4418485
+  },
+  "sss-rtofs-useast.v20261221T1800Z.json": {
+   "bytes": 4418688
+  }
+ }
+}

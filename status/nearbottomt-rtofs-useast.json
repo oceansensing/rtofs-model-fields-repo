@@ -1,0 +1,30 @@
+{
+ "schema": 1,
+ "product": "nearbottomt-rtofs-useast",
+ "title": "RTOFS US East near-bottom temperature",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-19T19:56:02Z",
+ "updated": "2026-12-19T19:56:02Z",
+ "hour": "2026-12-19T18:00:00Z",
+ "modelRun": "2026-12-19T00:00:00Z",
+ "source": "NOAA NCEP Global RTOFS",
+ "hours": [
+  "2026-12-19T18:00:00Z"
+ ],
+ "files": {
+  "nearbottomt-rtofs-useast.json": {
+   "bytes": 4072607,
+   "sha256": "d03620b003c95d0d9dc18944d710d7bd08f100189f752ddc5924e1be7548630f"
+  },
+  "nearbottomt-rtofs-useast.v20261219T1200Z.json": {
+   "bytes": 4070687
+  },
+  "nearbottomt-rtofs-useast.v20261219T1800Z.json": {
+   "bytes": 4070896
+  },
+  "nearbottomt-rtofs-useast.v20261221T1800Z.json": {
+   "bytes": 4071346
+  }
+ }
+}
