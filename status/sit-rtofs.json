@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "product": "sit-rtofs",
+ "title": "RTOFS sea ice thickness",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T19:58:30Z",
+ "began": "2026-12-26T19:57:41Z",
+ "updated": "2026-12-26T19:58:30Z",
+ "hour": "2026-12-26T20:00:00Z",
+ "modelRun": "2026-12-26T00:00:00Z",
+ "source": "NOAA NCEP Global RTOFS",
+ "hours": [
+  "2026-12-26T20:00:00Z"
+ ],
+ "files": {
+  "sit-rtofs.json": {
+   "bytes": 4891505,
+   "sha256": "6285bcb5a6fb4de600e0a9a17bfcfe69fdd344e0a0392c0d7b068b15962e324b"
+  },
+  "sit-rtofs.v20261226T1400Z.json": {
+   "bytes": 4883419
+  },
+  "sit-rtofs.v20261226T2000Z.json": {
+   "bytes": 4882969
+  },
+  "sit-rtofs.v20261228T1500Z.json": {
+   "bytes": 4880113
+  },
+  "sit-rtofs.v20261228T1600Z.json": {
+   "bytes": 4880021
+  },
+  "sit-rtofs.v20261228T1700Z.json": {
+   "bytes": 4879972
+  },
+  "sit-rtofs.v20261228T1800Z.json": {
+   "bytes": 4880036
+  },
+  "sit-rtofs.v20261228T1900Z.json": {
+   "bytes": 4880010
+  },
+  "sit-rtofs.v20261228T2000Z.json": {
+   "bytes": 4880049
+  }
+ }
+}

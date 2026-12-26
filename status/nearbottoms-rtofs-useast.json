@@ -1,0 +1,31 @@
+{
+ "schema": 1,
+ "product": "nearbottoms-rtofs-useast",
+ "title": "RTOFS US East near-bottom salinity",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T19:58:30Z",
+ "began": "2026-12-26T19:58:05Z",
+ "updated": "2026-12-26T19:58:30Z",
+ "hour": "2026-12-26T18:00:00Z",
+ "modelRun": "2026-12-26T00:00:00Z",
+ "source": "NOAA NCEP Global RTOFS",
+ "hours": [
+  "2026-12-26T18:00:00Z"
+ ],
+ "files": {
+  "nearbottoms-rtofs-useast.json": {
+   "bytes": 4408062,
+   "sha256": "bbdbab8531e93f9614cdb4c61e7724ef804e479d296621c4b948818fba9f76c5"
+  },
+  "nearbottoms-rtofs-useast.v20261226T1200Z.json": {
+   "bytes": 4406169
+  },
+  "nearbottoms-rtofs-useast.v20261226T1800Z.json": {
+   "bytes": 4406351
+  },
+  "nearbottoms-rtofs-useast.v20261228T1800Z.json": {
+   "bytes": 4406482
+  }
+ }
+}

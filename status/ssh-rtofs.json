@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "product": "ssh-rtofs",
+ "title": "RTOFS sea surface height",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T19:58:30Z",
+ "began": "2026-12-26T19:57:09Z",
+ "updated": "2026-12-26T19:58:30Z",
+ "hour": "2026-12-26T20:00:00Z",
+ "modelRun": "2026-12-26T00:00:00Z",
+ "source": "NOAA NCEP Global RTOFS",
+ "hours": [
+  "2026-12-26T20:00:00Z"
+ ],
+ "files": {
+  "ssh-rtofs.json": {
+   "bytes": 5868979,
+   "sha256": "c82deba1d7db5d2045bf1ee0bd668028a4225dfb1d5ea9da914735151789044b"
+  },
+  "ssh-rtofs.v20261226T1400Z.json": {
+   "bytes": 5859045
+  },
+  "ssh-rtofs.v20261226T2000Z.json": {
+   "bytes": 5860443
+  },
+  "ssh-rtofs.v20261228T1500Z.json": {
+   "bytes": 5852213
+  },
+  "ssh-rtofs.v20261228T1600Z.json": {
+   "bytes": 5852101
+  },
+  "ssh-rtofs.v20261228T1700Z.json": {
+   "bytes": 5851778
+  },
+  "ssh-rtofs.v20261228T1800Z.json": {
+   "bytes": 5851785
+  },
+  "ssh-rtofs.v20261228T1900Z.json": {
+   "bytes": 5852154
+  },
+  "ssh-rtofs.v20261228T2000Z.json": {
+   "bytes": 5852555
+  }
+ }
+}

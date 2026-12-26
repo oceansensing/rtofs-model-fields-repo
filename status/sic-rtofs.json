@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "product": "sic-rtofs",
+ "title": "RTOFS sea ice concentration",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T19:58:30Z",
+ "began": "2026-12-26T19:57:27Z",
+ "updated": "2026-12-26T19:58:30Z",
+ "hour": "2026-12-26T20:00:00Z",
+ "modelRun": "2026-12-26T00:00:00Z",
+ "source": "NOAA NCEP Global RTOFS",
+ "hours": [
+  "2026-12-26T20:00:00Z"
+ ],
+ "files": {
+  "sic-rtofs.json": {
+   "bytes": 4273930,
+   "sha256": "25568d468a3ab031501685510f7859b19ab4e197a654eeeee3cbdac8b085febf"
+  },
+  "sic-rtofs.v20261226T1400Z.json": {
+   "bytes": 4266639
+  },
+  "sic-rtofs.v20261226T2000Z.json": {
+   "bytes": 4265394
+  },
+  "sic-rtofs.v20261228T1500Z.json": {
+   "bytes": 4266177
+  },
+  "sic-rtofs.v20261228T1600Z.json": {
+   "bytes": 4265855
+  },
+  "sic-rtofs.v20261228T1700Z.json": {
+   "bytes": 4265500
+  },
+  "sic-rtofs.v20261228T1800Z.json": {
+   "bytes": 4265314
+  },
+  "sic-rtofs.v20261228T1900Z.json": {
+   "bytes": 4265210
+  },
+  "sic-rtofs.v20261228T2000Z.json": {
+   "bytes": 4265113
+  }
+ }
+}
