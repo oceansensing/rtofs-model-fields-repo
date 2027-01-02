@@ -1,0 +1,178 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2027-01-02T14:08:50Z",
+ "mode": "full",
+ "run": {
+  "id": "53306554050",
+  "url": "https://github.com/oceansensing/rtofs-model-fields-repo/actions/runs/53306554050"
+ },
+ "schedule": {
+  "crons": [
+   "51 1,7,13,19 * * *"
+  ],
+  "longestGapHours": 6.0
+ },
+ "products": {
+  "ssh-rtofs": {
+   "title": "RTOFS sea surface height",
+   "roots": [
+    "ssh-rtofs.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T14:08:50Z",
+   "updated": "2027-01-02T14:08:50Z",
+   "hour": "2027-01-02T14:00:00Z",
+   "modelRun": "2027-01-02T00:00:00Z",
+   "source": "NOAA NCEP Global RTOFS",
+   "hours": [
+    "2027-01-02T14:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.15,
+   "nearestOffsetHours": 0.15
+  },
+  "sic-rtofs": {
+   "title": "RTOFS sea ice concentration",
+   "roots": [
+    "sic-rtofs.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T14:08:50Z",
+   "updated": "2027-01-02T14:08:50Z",
+   "hour": "2027-01-02T14:00:00Z",
+   "modelRun": "2027-01-02T00:00:00Z",
+   "source": "NOAA NCEP Global RTOFS",
+   "hours": [
+    "2027-01-02T14:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.15,
+   "nearestOffsetHours": 0.15
+  },
+  "sit-rtofs": {
+   "title": "RTOFS sea ice thickness",
+   "roots": [
+    "sit-rtofs.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T14:08:50Z",
+   "updated": "2027-01-02T14:08:50Z",
+   "hour": "2027-01-02T14:00:00Z",
+   "modelRun": "2027-01-02T00:00:00Z",
+   "source": "NOAA NCEP Global RTOFS",
+   "hours": [
+    "2027-01-02T14:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 0.15,
+   "nearestOffsetHours": 0.15
+  },
+  "sst-rtofs-useast": {
+   "title": "RTOFS US East surface temperature",
+   "roots": [
+    "sst-rtofs-useast.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T14:08:50Z",
+   "updated": "2027-01-02T14:08:50Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T00:00:00Z",
+   "source": "NOAA NCEP Global RTOFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 2.15,
+   "nearestOffsetHours": 2.15
+  },
+  "sss-rtofs-useast": {
+   "title": "RTOFS US East surface salinity",
+   "roots": [
+    "sss-rtofs-useast.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T14:08:50Z",
+   "updated": "2027-01-02T14:08:50Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T00:00:00Z",
+   "source": "NOAA NCEP Global RTOFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 2.15,
+   "nearestOffsetHours": 2.15
+  },
+  "nearbottomt-rtofs-useast": {
+   "title": "RTOFS US East near-bottom temperature",
+   "roots": [
+    "nearbottomt-rtofs-useast.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T14:08:50Z",
+   "updated": "2027-01-02T14:08:50Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T00:00:00Z",
+   "source": "NOAA NCEP Global RTOFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 2.15,
+   "nearestOffsetHours": 2.15
+  },
+  "nearbottoms-rtofs-useast": {
+   "title": "RTOFS US East near-bottom salinity",
+   "roots": [
+    "nearbottoms-rtofs-useast.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T14:08:50Z",
+   "updated": "2027-01-02T14:08:50Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T00:00:00Z",
+   "source": "NOAA NCEP Global RTOFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 2.15,
+   "nearestOffsetHours": 2.15
+  },
+  "nearbottomdepth-rtofs-useast": {
+   "title": "RTOFS US East depth of the near-bottom level",
+   "roots": [
+    "nearbottomdepth-rtofs-useast.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2027-01-02T14:08:50Z",
+   "updated": "2027-01-02T14:08:50Z",
+   "hour": "2027-01-02T12:00:00Z",
+   "modelRun": "2027-01-02T00:00:00Z",
+   "source": "NOAA NCEP Global RTOFS",
+   "hours": [
+    "2027-01-02T12:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 2.15,
+   "nearestOffsetHours": 2.15
+  }
+ }
+}

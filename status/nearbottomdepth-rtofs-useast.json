@@ -1,0 +1,22 @@
+{
+ "schema": 1,
+ "product": "nearbottomdepth-rtofs-useast",
+ "title": "RTOFS US East depth of the near-bottom level",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T14:08:50Z",
+ "began": "2027-01-02T14:07:22Z",
+ "updated": "2027-01-02T14:08:50Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T00:00:00Z",
+ "source": "NOAA NCEP Global RTOFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "nearbottomdepth-rtofs-useast.json": {
+   "bytes": 4696538,
+   "sha256": "99e4507f3c42eb838aaef25f82b11a5bfb03e9097f22ccae394fa94e6b8a5ca4"
+  }
+ }
+}

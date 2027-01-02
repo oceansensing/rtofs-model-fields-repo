@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "product": "sss-rtofs-useast",
+ "title": "RTOFS US East surface salinity",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T14:08:50Z",
+ "began": "2027-01-02T14:04:16Z",
+ "updated": "2027-01-02T14:08:50Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T00:00:00Z",
+ "source": "NOAA NCEP Global RTOFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "sss-rtofs-useast.json": {
+   "bytes": 4419944,
+   "sha256": "c39907abb13ed637132d97f1d499c73ddad4d81a8b1ee367544c25e6ce691273"
+  },
+  "sss-rtofs-useast.v20270101T1200Z.r20270102T0000Z.json": {
+   "bytes": 4418199
+  },
+  "sss-rtofs-useast.v20270101T1800Z.r20270102T0000Z.json": {
+   "bytes": 4418352
+  },
+  "sss-rtofs-useast.v20270102T0000Z.r20270102T0000Z.json": {
+   "bytes": 4418426
+  },
+  "sss-rtofs-useast.v20270102T0600Z.r20270102T0000Z.json": {
+   "bytes": 4418528
+  },
+  "sss-rtofs-useast.v20270102T1200Z.json": {
+   "bytes": 4418321
+  },
+  "sss-rtofs-useast.v20270102T1800Z.json": {
+   "bytes": 4418795
+  },
+  "sss-rtofs-useast.v20270103T0000Z.json": {
+   "bytes": 4419031
+  },
+  "sss-rtofs-useast.v20270103T0600Z.json": {
+   "bytes": 4418804
+  },
+  "sss-rtofs-useast.v20270103T1200Z.json": {
+   "bytes": 4418871
+  },
+  "sss-rtofs-useast.v20270103T1800Z.json": {
+   "bytes": 4418962
+  },
+  "sss-rtofs-useast.v20270104T0000Z.json": {
+   "bytes": 4418792
+  },
+  "sss-rtofs-useast.v20270104T0600Z.json": {
+   "bytes": 4419080
+  },
+  "sss-rtofs-useast.v20270104T1200Z.json": {
+   "bytes": 4418939
+  }
+ }
+}

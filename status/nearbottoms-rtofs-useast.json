@@ -1,0 +1,61 @@
+{
+ "schema": 1,
+ "product": "nearbottoms-rtofs-useast",
+ "title": "RTOFS US East near-bottom salinity",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T14:08:50Z",
+ "began": "2027-01-02T14:05:50Z",
+ "updated": "2027-01-02T14:08:50Z",
+ "hour": "2027-01-02T12:00:00Z",
+ "modelRun": "2027-01-02T00:00:00Z",
+ "source": "NOAA NCEP Global RTOFS",
+ "hours": [
+  "2027-01-02T12:00:00Z"
+ ],
+ "files": {
+  "nearbottoms-rtofs-useast.json": {
+   "bytes": 4408648,
+   "sha256": "85d88a1c3231b5c2b7c7b55c65fdad45d3ed68cd44aa5db415a77acd3fa17657"
+  },
+  "nearbottoms-rtofs-useast.v20270101T1200Z.r20270102T0000Z.json": {
+   "bytes": 4406880
+  },
+  "nearbottoms-rtofs-useast.v20270101T1800Z.r20270102T0000Z.json": {
+   "bytes": 4406769
+  },
+  "nearbottoms-rtofs-useast.v20270102T0000Z.r20270102T0000Z.json": {
+   "bytes": 4407061
+  },
+  "nearbottoms-rtofs-useast.v20270102T0600Z.r20270102T0000Z.json": {
+   "bytes": 4406937
+  },
+  "nearbottoms-rtofs-useast.v20270102T1200Z.json": {
+   "bytes": 4406921
+  },
+  "nearbottoms-rtofs-useast.v20270102T1800Z.json": {
+   "bytes": 4406947
+  },
+  "nearbottoms-rtofs-useast.v20270103T0000Z.json": {
+   "bytes": 4406933
+  },
+  "nearbottoms-rtofs-useast.v20270103T0600Z.json": {
+   "bytes": 4406766
+  },
+  "nearbottoms-rtofs-useast.v20270103T1200Z.json": {
+   "bytes": 4406739
+  },
+  "nearbottoms-rtofs-useast.v20270103T1800Z.json": {
+   "bytes": 4406648
+  },
+  "nearbottoms-rtofs-useast.v20270104T0000Z.json": {
+   "bytes": 4406584
+  },
+  "nearbottoms-rtofs-useast.v20270104T0600Z.json": {
+   "bytes": 4406585
+  },
+  "nearbottoms-rtofs-useast.v20270104T1200Z.json": {
+   "bytes": 4406698
+  }
+ }
+}
